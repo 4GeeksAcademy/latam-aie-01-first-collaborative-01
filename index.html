@@ -1,3 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Tienda premium de ropa en Francia: moda contemporánea con estilo, calidad y novedades para una experiencia de compra elegante."
+    />
+    <title>Maison Élan - Moda premium en Francia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ClothingStore",
+        "name": "Maison Élan",
+        "description": "Tienda online de ropa premium con colección de moda contemporánea, calzado y accesorios.",
+        "url": "https://www.maisonelan.example",
+        "telephone": "+33 1 23 45 67 89",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "14 Rue de la Mode",
+          "addressLocality": "París",
+          "addressCountry": "FR"
+        },
+        "sameAs": [
+          "https://www.instagram.com/maisonelan",
+          "https://www.facebook.com/maisonelan"
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased">
+    <header class="border-b border-slate-200 bg-white/90 backdrop-blur-sm sticky top-0 z-20">
+      <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
+        <a href="index.html" class="text-lg font-semibold tracking-[0.2em] text-slate-900">
+          MAISON ÉLAN
+        </a>
+        <div class="hidden flex-1 items-center justify-center lg:flex">
+          <form class="w-full max-w-xl" aria-label="Buscar productos">
+            <label for="search" class="sr-only">Buscar productos</label>
+            <div class="relative">
+              <input
+                id="search"
+                type="search"
+                placeholder="Buscar camisas, pantalones, accesorios..."
+                class="w-full rounded-full border border-slate-200 bg-slate-50 px-4 py-3 pr-14 text-sm text-slate-900 outline-none transition focus:border-slate-400 focus:ring-2 focus:ring-slate-200"
+              />
+              <button
+                type="submit"
+                class="absolute right-2 top-1/2 -translate-y-1/2 rounded-full bg-slate-900 px-4 py-2 text-sm font-medium text-white transition hover:bg-slate-700"
+              >
+                Buscar
+              </button>
+            </div>
+          </form>
+        </div>
+        <nav class="flex items-center gap-3 text-sm font-medium text-slate-700 lg:gap-6">
+          <a href="index.html" class="hover:text-slate-900">Home</a>
+          <a href="catalogo.html" class="hover:text-slate-900">Catálogo</a>
+          <a href="carrito.html" class="hover:text-slate-900">Carrito</a>
+          <a href="checkout.html" class="hover:text-slate-900">Checkout</a>
+          <a href="#" class="rounded-full border border-slate-200 bg-slate-100 px-4 py-2 text-slate-900 hover:bg-slate-200">Mi cuenta</a>
+        </nav>
+      </div>
+      <div class="mx-auto flex max-w-7xl items-center justify-center px-4 pb-4 sm:px-6 lg:px-8 lg:hidden">
+        <form class="w-full" aria-label="Buscar productos">
+          <label for="search-mobile" class="sr-only">Buscar productos</label>
+          <div class="relative">
+            <input
+              id="search-mobile"
+              type="search"
+              placeholder="Buscar ropa premium..."
+              class="w-full rounded-full border border-slate-200 bg-slate-50 px-4 py-3 pr-24 text-sm text-slate-900 outline-none transition focus:border-slate-400 focus:ring-2 focus:ring-slate-200"
+            />
+            <button
+              type="submit"
+              class="absolute right-2 top-1/2 -translate-y-1/2 rounded-full bg-slate-900 px-4 py-2 text-sm font-medium text-white hover:bg-slate-700"
+            >
+              Buscar
+            </button>
+          </div>
+        </form>
+      </div>
+    </header>
+
+    <main class="space-y-16 py-10">
+      <section class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+          <div class="space-y-6">
+            <p class="inline-flex rounded-full bg-slate-100 px-4 py-1 text-sm uppercase tracking-[0.3em] text-slate-600">
+              Colección primavera-verano
+            </p>
+            <h1 class="max-w-2xl text-4xl font-semibold tracking-tight text-slate-900 sm:text-5xl">
+              Estilo francés para cada día, con elegancia natural.
+            </h1>
+            <p class="max-w-xl text-base leading-8 text-slate-600 sm:text-lg">
+              Descubre prendas cuidadosamente seleccionadas, cortes atemporales y detalles premium que hablan de modernidad y sencillez.
+            </p>
+            <div class="flex flex-col gap-4 sm:flex-row">
+              <a
+                href="catalogo.html"
+                class="inline-flex w-full items-center justify-center rounded-full bg-slate-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-slate-700 sm:w-auto"
+              >
+                Explorar catálogo
+              </a>
+              <a
+                href="producto.html"
+                class="inline-flex w-full items-center justify-center rounded-full border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-900 transition hover:border-slate-400 sm:w-auto"
+              >
+                Ver producto destacado
+              </a>
+            </div>
+          </div>
+          <div class="overflow-hidden rounded-[2rem] bg-slate-100 p-6 shadow-lg shadow-slate-200/80 sm:p-8">
+            <img
+              src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80"
+              alt="Modelo vistiendo colección de moda premium"
+              class="h-full w-full rounded-3xl object-cover"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <p class="text-sm uppercase tracking-[0.3em] text-slate-500">Nuevos lanzamientos</p>
+            <h2 class="mt-2 text-3xl font-semibold text-slate-900">Llega lo más reciente</h2>
+          </div>
+          <p class="max-w-xl text-sm leading-6 text-slate-600">
+            Diseños frescos con líneas limpias y materiales seleccionados para un estilo contemporáneo y elegante.
+          </p>
+        </div>
+
+        <div class="mt-8 grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
+          <article class="group overflow-hidden rounded-[1.5rem] border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+            <img
+              src="https://images.unsplash.com/photo-1521334884684-d80222895322?auto=format&fit=crop&w=700&q=80"
+              alt="Chaqueta ligera de lino color beige"
+              class="h-72 w-full object-cover"
+            />
+            <div class="space-y-3 p-6">
+              <p class="text-xs uppercase tracking-[0.3em] text-slate-500">Chaquetas</p>
+              <h3 class="text-xl font-semibold text-slate-900">Chaqueta Parisienne</h3>
+              <p class="text-sm text-slate-600">Linen premium con caída fluida.</p>
+              <div class="flex items-center justify-between pt-3">
+                <span class="text-lg font-semibold text-slate-900">€158</span>
+                <a href="producto.html" class="text-sm font-semibold text-slate-700 transition hover:text-slate-900">Ver producto</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="group overflow-hidden rounded-[1.5rem] border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+            <img
+              src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=700&q=80"
+              alt="Vestido midi de seda en tonos suaves"
+              class="h-72 w-full object-cover"
+            />
+            <div class="space-y-3 p-6">
+              <p class="text-xs uppercase tracking-[0.3em] text-slate-500">Vestidos</p>
+              <h3 class="text-xl font-semibold text-slate-900">Vestido Nuit</h3>
+              <p class="text-sm text-slate-600">Seda natural para un look sofisticado.</p>
+              <div class="flex items-center justify-between pt-3">
+                <span class="text-lg font-semibold text-slate-900">€189</span>
+                <a href="producto.html" class="text-sm font-semibold text-slate-700 transition hover:text-slate-900">Ver producto</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="group overflow-hidden rounded-[1.5rem] border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+            <img
+              src="https://images.unsplash.com/photo-1495121605193-b116b5b9c5d5?auto=format&fit=crop&w=700&q=80"
+              alt="Camisa estructurada blanca con botones"
+              class="h-72 w-full object-cover"
+            />
+            <div class="space-y-3 p-6">
+              <p class="text-xs uppercase tracking-[0.3em] text-slate-500">Camisas</p>
+              <h3 class="text-xl font-semibold text-slate-900">Camisa Épurée</h3>
+              <p class="text-sm text-slate-600">Corte relajado y textura suave.</p>
+              <div class="flex items-center justify-between pt-3">
+                <span class="text-lg font-semibold text-slate-900">€98</span>
+                <a href="producto.html" class="text-sm font-semibold text-slate-700 transition hover:text-slate-900">Ver producto</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="group overflow-hidden rounded-[1.5rem] border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+            <img
+              src="https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?auto=format&fit=crop&w=700&q=80"
+              alt="Pantalones de tela en tono gris oscuro"
+              class="h-72 w-full object-cover"
+            />
+            <div class="space-y-3 p-6">
+              <p class="text-xs uppercase tracking-[0.3em] text-slate-500">Pantalones</p>
+              <h3 class="text-xl font-semibold text-slate-900">Pantalón Côte</h3>
+              <p class="text-sm text-slate-600">Ajuste moderno para uso diario.</p>
+              <div class="flex items-center justify-between pt-3">
+                <span class="text-lg font-semibold text-slate-900">€125</span>
+                <a href="producto.html" class="text-sm font-semibold text-slate-700 transition hover:text-slate-900">Ver producto</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <p class="text-sm uppercase tracking-[0.3em] text-slate-500">Más vendidos</p>
+            <h2 class="mt-2 text-3xl font-semibold text-slate-900">Favoritos de nuestros clientes</h2>
+          </div>
+          <p class="max-w-xl text-sm leading-6 text-slate-600">
+            Selecciones atemporales que combinan diseño, comodidad y presencia en cualquier guardarropa.
+          </p>
+        </div>
+
+        <div class="mt-8 grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
+          <article class="group overflow-hidden rounded-[1.5rem] border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+            <img
+              src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=700&q=80"
+              alt="Suéter de punto en color marfil"
+              class="h-72 w-full object-cover"
+            />
+            <div class="space-y-3 p-6">
+              <p class="text-xs uppercase tracking-[0.3em] text-slate-500">Suéteres</p>
+              <h3 class="text-xl font-semibold text-slate-900">Suéter Lumière</h3>
+              <p class="text-sm text-slate-600">Textura acogedora para todo el año.</p>
+              <div class="flex items-center justify-between pt-3">
+                <span class="text-lg font-semibold text-slate-900">€112</span>
+                <a href="producto.html" class="text-sm font-semibold text-slate-700 transition hover:text-slate-900">Ver producto</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="group overflow-hidden rounded-[1.5rem] border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+            <img
+              src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80"
+              alt="Bolso estructurado de cuero color negro"
+              class="h-72 w-full object-cover"
+            />
+            <div class="space-y-3 p-6">
+              <p class="text-xs uppercase tracking-[0.3em] text-slate-500">Accesorios</p>
+              <h3 class="text-xl font-semibold text-slate-900">Bolso Atelier</h3>
+              <p class="text-sm text-slate-600">Acabado premium y silueta minimalista.</p>
+              <div class="flex items-center justify-between pt-3">
+                <span class="text-lg font-semibold text-slate-900">€145</span>
+                <a href="producto.html" class="text-sm font-semibold text-slate-700 transition hover:text-slate-900">Ver producto</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="group overflow-hidden rounded-[1.5rem] border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+            <img
+              src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=700&q=80"
+              alt="Zapatillas blancas de diseño elegante"
+              class="h-72 w-full object-cover"
+            />
+            <div class="space-y-3 p-6">
+              <p class="text-xs uppercase tracking-[0.3em] text-slate-500">Calzado</p>
+              <h3 class="text-xl font-semibold text-slate-900">Sneakers Élan</h3>
+              <p class="text-sm text-slate-600">Comodidad y estética urbana.</p>
+              <div class="flex items-center justify-between pt-3">
+                <span class="text-lg font-semibold text-slate-900">€132</span>
+                <a href="producto.html" class="text-sm font-semibold text-slate-700 transition hover:text-slate-900">Ver producto</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="group overflow-hidden rounded-[1.5rem] border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+            <img
+              src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=700&q=80"
+              alt="Chaqueta deportiva moderna color azul marino"
+              class="h-72 w-full object-cover"
+            />
+            <div class="space-y-3 p-6">
+              <p class="text-xs uppercase tracking-[0.3em] text-slate-500">Chaquetas</p>
+              <h3 class="text-xl font-semibold text-slate-900">Blazer Urbano</h3>
+              <p class="text-sm text-slate-600">Estructura ligera con presencia.
+</p>
+              <div class="flex items-center justify-between pt-3">
+                <span class="text-lg font-semibold text-slate-900">€172</span>
+                <a href="producto.html" class="text-sm font-semibold text-slate-700 transition hover:text-slate-900">Ver producto</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-slate-200 bg-white py-12">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid gap-10 md:grid-cols-3">
+          <div class="space-y-4">
+            <p class="text-sm uppercase tracking-[0.3em] text-slate-500">Categorías</p>
+            <ul class="space-y-3 text-sm text-slate-700">
+              <li><a href="catalogo.html" class="hover:text-slate-900">Calzado</a></li>
+              <li><a href="catalogo.html" class="hover:text-slate-900">Camisas</a></li>
+              <li><a href="catalogo.html" class="hover:text-slate-900">Pantalones</a></li>
+              <li><a href="catalogo.html" class="hover:text-slate-900">Accesorios</a></li>
+            </ul>
+          </div>
+
+          <div class="space-y-4">
+            <p class="text-sm uppercase tracking-[0.3em] text-slate-500">Legal</p>
+            <ul class="space-y-3 text-sm text-slate-700">
+              <li><a href="#" class="hover:text-slate-900">Términos y condiciones</a></li>
+              <li><a href="#" class="hover:text-slate-900">Política de privacidad</a></li>
+              <li><a href="#" class="hover:text-slate-900">Sobre la marca</a></li>
+            </ul>
+          </div>
+
+          <div class="space-y-4">
+            <p class="text-sm uppercase tracking-[0.3em] text-slate-500">Contacto</p>
+            <div class="space-y-3 text-sm text-slate-700">
+              <p>hola@maisonelan.example</p>
+              <p>+33 1 23 45 67 89</p>
+              <p>Instagram: @maisonelan</p>
+            </div>
+          </div>
+        </div>
+        <div class="mt-10 border-t border-slate-200 pt-6 text-center text-sm text-slate-500">
+          © 2026 Maison Élan. Todos los derechos reservados.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
 <!doctype html>
 <html lang="es">
 <head>
