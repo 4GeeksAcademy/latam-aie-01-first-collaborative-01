@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Carrito de Compras</title>
+		<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+	</head>
+	<body class="min-h-screen bg-slate-100 text-slate-800 antialiased">
+		<main class="mx-auto min-h-screen w-full max-w-7xl px-4 py-6 sm:px-6 lg:px-8 lg:py-10">
+			<header class="mb-6 sm:mb-8">
+				<p class="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Tu tienda</p>
+				<h1 class="mt-2 text-2xl font-semibold text-slate-900 sm:text-3xl">Carrito de compras</h1>
+				<p class="mt-2 text-sm text-slate-600 sm:text-base">
+					Revisa tus productos antes de finalizar. Puedes ajustar cantidades en cualquier momento.
+				</p>
+			</header>
+
+			<section class="grid gap-6 lg:grid-cols-[1fr_360px] xl:gap-8">
+				<div class="space-y-4">
+					<article class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5">
+						<div class="flex flex-col gap-4 sm:flex-row sm:items-start">
+							<img
+								src="https://images.unsplash.com/photo-1565372910979-a4f6f57ab6d2?auto=format&fit=crop&w=400&q=80"
+								alt="Botella de kefir natural"
+								class="h-20 w-20 rounded-lg object-cover"
+							/>
+							<div class="flex-1">
+								<div class="flex flex-col gap-1 sm:flex-row sm:items-start sm:justify-between">
+									<div>
+										<h2 class="text-base font-semibold text-slate-900">Kefir Artesanal 1L</h2>
+										<p class="text-sm text-slate-600">Bebida probiotica para bienestar digestivo diario.</p>
+									</div>
+									<p class="text-sm font-medium text-slate-700">$5.99 c/u</p>
+								</div>
+								<div class="mt-4 flex flex-wrap items-center justify-between gap-4">
+									<div class="inline-flex items-center rounded-lg border border-slate-300 bg-slate-50">
+										<button class="px-3 py-1.5 text-slate-600 transition hover:bg-slate-200" aria-label="Disminuir cantidad de kefir">-</button>
+										<span class="px-3 py-1.5 text-sm font-medium text-slate-900">2</span>
+										<button class="px-3 py-1.5 text-slate-600 transition hover:bg-slate-200" aria-label="Aumentar cantidad de kefir">+</button>
+									</div>
+									<p class="text-base font-semibold text-slate-900">Total: $11.98</p>
+								</div>
+							</div>
+						</div>
+					</article>
+
+					<article class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5">
+						<div class="flex flex-col gap-4 sm:flex-row sm:items-start">
+							<img
+								src="https://images.unsplash.com/photo-1616486788371-62d930495c44?auto=format&fit=crop&w=400&q=80"
+								alt="Cojin decorativo textil en sofa"
+								class="h-20 w-20 rounded-lg object-cover"
+							/>
+							<div class="flex-1">
+								<div class="flex flex-col gap-1 sm:flex-row sm:items-start sm:justify-between">
+									<div>
+										<h2 class="text-base font-semibold text-slate-900">Cojin Textil Terra</h2>
+										<p class="text-sm text-slate-600">Pieza de decoracion artesanal en lino y algodon.</p>
+									</div>
+									<p class="text-sm font-medium text-slate-700">$34.50 c/u</p>
+								</div>
+								<div class="mt-4 flex flex-wrap items-center justify-between gap-4">
+									<div class="inline-flex items-center rounded-lg border border-slate-300 bg-slate-50">
+										<button class="px-3 py-1.5 text-slate-600 transition hover:bg-slate-200" aria-label="Disminuir cantidad de cojin">-</button>
+										<span class="px-3 py-1.5 text-sm font-medium text-slate-900">1</span>
+										<button class="px-3 py-1.5 text-slate-600 transition hover:bg-slate-200" aria-label="Aumentar cantidad de cojin">+</button>
+									</div>
+									<p class="text-base font-semibold text-slate-900">Total: $34.50</p>
+								</div>
+							</div>
+						</div>
+					</article>
+
+					<article class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5">
+						<div class="flex flex-col gap-4 sm:flex-row sm:items-start">
+							<img
+								src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=400&q=80"
+								alt="Ebook en tablet"
+								class="h-20 w-20 rounded-lg object-cover"
+							/>
+							<div class="flex-1">
+								<div class="flex flex-col gap-1 sm:flex-row sm:items-start sm:justify-between">
+									<div>
+										<h2 class="text-base font-semibold text-slate-900">Ebook: Guia de Productividad</h2>
+										<p class="text-sm text-slate-600">Recurso digital en PDF con plantillas y ejercicios practicos.</p>
+									</div>
+									<p class="text-sm font-medium text-slate-700">$19.00 c/u</p>
+								</div>
+								<div class="mt-4 flex flex-wrap items-center justify-between gap-4">
+									<div class="inline-flex items-center rounded-lg border border-slate-300 bg-slate-50">
+										<button class="px-3 py-1.5 text-slate-600 transition hover:bg-slate-200" aria-label="Disminuir cantidad de ebook">-</button>
+										<span class="px-3 py-1.5 text-sm font-medium text-slate-900">1</span>
+										<button class="px-3 py-1.5 text-slate-600 transition hover:bg-slate-200" aria-label="Aumentar cantidad de ebook">+</button>
+									</div>
+									<p class="text-base font-semibold text-slate-900">Total: $19.00</p>
+								</div>
+							</div>
+						</div>
+					</article>
+				</div>
+
+				<aside class="lg:sticky lg:top-8 lg:self-start">
+					<div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+						<h2 class="text-lg font-semibold text-slate-900">Resumen de compra</h2>
+						<div class="mt-5 space-y-3 text-sm sm:text-base">
+							<div class="flex items-center justify-between text-slate-600">
+								<span>Subtotal</span>
+								<span class="font-medium text-slate-800">$65.48</span>
+							</div>
+							<div class="flex items-center justify-between text-slate-600">
+								<span>Impuestos (16%)</span>
+								<span class="font-medium text-slate-800">$10.48</span>
+							</div>
+							<div class="border-t border-slate-200 pt-3">
+								<div class="flex items-center justify-between">
+									<span class="text-base font-semibold text-slate-900">Total</span>
+									<span class="text-2xl font-bold text-slate-900">$75.96</span>
+								</div>
+							</div>
+						</div>
+						<button
+							type="button"
+							class="mt-6 w-full rounded-xl bg-emerald-700 px-4 py-3 text-sm font-semibold text-white shadow-sm transition duration-300 hover:-translate-y-0.5 hover:bg-emerald-800 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2"
+						>
+							Finalizar compra
+						</button>
+					</div>
+				</aside>
+			</section>
+		</main>
+	</body>
+</html>

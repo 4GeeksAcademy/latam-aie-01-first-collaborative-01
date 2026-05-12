@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explora nuestro catálogo de ropa premium: calzado, camisas, pantalones y accesorios. Diseño elegante y calidad excepcional para el cliente exigente.">
+    <meta name="keywords" content="ropa premium, moda francesa, calzado, camisas, accesorios">
+    <meta name="author" content="Premium Fashion Brand">
+    <title>Catálogo de Productos | Premium Fashion</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Schema.org - CollectionPage -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Catálogo de Productos",
+        "description": "Catálogo completo de ropa premium: calzado, camisas, pantalones y accesorios",
+        "url": "https://ejemplo.com/catalogo.html",
+        "mainEntity": {
+            "@type": "ItemList",
+            "name": "Productos Disponibles",
+            "numberOfItems": "20"
+        }
+    }
+    </script>
+</head>
+<body class="bg-white text-gray-900 font-sans">
+
+    <!-- HEADER & NAVBAR -->
+    <header class="sticky top-0 z-50 bg-white border-b border-gray-200 shadow-sm">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+            <!-- Logo / Marca -->
+            <div class="flex items-center">
+                <a href="index.html" class="text-2xl font-bold text-gray-900 tracking-tight">
+                    Premium Fashion
+                </a>
+            </div>
+
+            <!-- Barra de búsqueda - Escritorio -->
+            <div class="hidden md:block flex-1 mx-8">
+                <div class="relative max-w-xs">
+                    <input 
+                        type="text" 
+                        placeholder="Buscar productos..." 
+                        class="w-full px-4 py-2 rounded-lg bg-gray-100 text-sm text-gray-900 placeholder-gray-500 focus:outline-none focus:bg-gray-50"
+                        aria-label="Buscar en el catálogo"
+                    >
+                    <button class="absolute right-3 top-2.5 text-gray-400" aria-label="Enviar búsqueda">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Links de navegación -->
+            <div class="hidden lg:flex items-center space-x-6">
+                <a href="index.html" class="text-sm font-medium text-gray-700 hover:text-gray-900 transition">Home</a>
+                <a href="catalogo.html" class="text-sm font-medium text-gray-900 border-b-2 border-gray-900">Catálogo</a>
+                <a href="carrito.html" class="text-sm font-medium text-gray-700 hover:text-gray-900 transition">Carrito</a>
+                <a href="checkout.html" class="text-sm font-medium text-gray-700 hover:text-gray-900 transition">Checkout</a>
+            </div>
+
+            <!-- Cuenta de usuario -->
+            <div class="flex items-center space-x-4">
+                <button aria-label="Cuenta de usuario" class="text-gray-700 hover:text-gray-900 transition">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                    </svg>
+                </button>
+                <a href="carrito.html" aria-label="Carrito de compras" class="text-gray-700 hover:text-gray-900 transition">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                    </svg>
+                </a>
+            </div>
+        </nav>
+
+        <!-- Barra de búsqueda - Móvil -->
+        <div class="md:hidden px-4 pb-4">
+            <div class="relative">
+                <input 
+                    type="text" 
+                    placeholder="Buscar..." 
+                    class="w-full px-4 py-2 rounded-lg bg-gray-100 text-sm text-gray-900 placeholder-gray-500 focus:outline-none"
+                    aria-label="Buscar en el catálogo"
+                >
+                <button class="absolute right-3 top-2.5 text-gray-400" aria-label="Enviar búsqueda">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Links móviles -->
+        <div class="lg:hidden px-4 pb-4 flex space-x-4">
+            <a href="index.html" class="text-xs font-medium text-gray-700">Home</a>
+            <a href="catalogo.html" class="text-xs font-medium text-gray-900 border-b-2 border-gray-900">Catálogo</a>
+            <a href="carrito.html" class="text-xs font-medium text-gray-700">Carrito</a>
+            <a href="checkout.html" class="text-xs font-medium text-gray-700">Checkout</a>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+
+        <!-- Encabezado del catálogo -->
+        <section class="mb-12 text-center">
+            <h1 class="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">
+                Catálogo de Productos
+            </h1>
+            <p class="text-lg text-gray-600 mb-2">
+                Explora nuestra colección premium de ropa, calzado y accesorios
+            </p>
+            <p class="text-md text-gray-500">
+                Diseño elegante, calidad excepcional. Seleccionado para el cliente exigente.
+            </p>
+        </section>
+
+        <!-- Barra de filtros -->
+        <section class="mb-10 bg-gray-50 p-6 rounded-lg border border-gray-200">
+            <h2 class="text-lg font-semibold text-gray-900 mb-4">Filtrar productos</h2>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-6">
+                <!-- Filtro por categoría -->
+                <div>
+                    <label for="categoria" class="block text-sm font-medium text-gray-700 mb-2">
+                        Categoría
+                    </label>
+                    <select 
+                        id="categoria" 
+                        class="w-full px-4 py-2 rounded-lg border border-gray-300 bg-white text-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-gray-400"
+                        aria-label="Filtrar por categoría"
+                    >
+                        <option value="todos">Todos</option>
+                        <option value="calzado">Calzado</option>
+                        <option value="camisas">Camisas</option>
+                        <option value="pantalones">Pantalones</option>
+                        <option value="accesorios">Accesorios</option>
+                    </select>
+                </div>
+
+                <!-- Filtro por talla -->
+                <div>
+                    <label for="talla" class="block text-sm font-medium text-gray-700 mb-2">
+                        Talla
+                    </label>
+                    <select 
+                        id="talla" 
+                        class="w-full px-4 py-2 rounded-lg border border-gray-300 bg-white text-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-gray-400"
+                        aria-label="Filtrar por talla"
+                    >
+                        <option value="todas">Todas</option>
+                        <option value="xs">XS</option>
+                        <option value="s">S</option>
+                        <option value="m">M</option>
+                        <option value="l">L</option>
+                        <option value="xl">XL</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <!-- Grid de productos -->
+        <section>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <!-- Producto 1 -->
+                <article class="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="aspect-square bg-gray-100 overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=400&fit=crop" 
+                            alt="Zapatilla deportiva premium en blanco y negro" 
+                            class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                        >
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold text-gray-900">Zapatilla Sport Elite</h3>
+                        <p class="text-xs text-gray-500 mt-1">Calzado</p>
+                        <p class="text-xs text-gray-600 mt-2">Tallas: 36-45</p>
+                        <p class="text-lg font-bold text-gray-900 mt-3">€129.00</p>
+                        <p class="text-xs text-gray-400 mt-1">Ref: ZSE-001</p>
+                        <a href="producto.html" class="mt-4 block w-full bg-gray-900 text-white text-center py-2 rounded-lg text-sm font-medium hover:bg-gray-800 transition">
+                            Ver producto
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Producto 2 -->
+                <article class="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="aspect-square bg-gray-100 overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1596777684687-36319db52862?w=400&h=400&fit=crop" 
+                            alt="Camisa casual blanca de algodón premium" 
+                            class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                        >
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold text-gray-900">Camisa Oxford Blanca</h3>
+                        <p class="text-xs text-gray-500 mt-1">Camisas</p>
+                        <p class="text-xs text-gray-600 mt-2">Tallas: XS-XL</p>
+                        <p class="text-lg font-bold text-gray-900 mt-3">€69.00</p>
+                        <p class="text-xs text-gray-400 mt-1">Ref: COX-002</p>
+                        <a href="producto.html" class="mt-4 block w-full bg-gray-900 text-white text-center py-2 rounded-lg text-sm font-medium hover:bg-gray-800 transition">
+                            Ver producto
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Producto 3 -->
+                <article class="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="aspect-square bg-gray-100 overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1542272604-787c62d465d1?w=400&h=400&fit=crop" 
+                            alt="Pantalón vaquero azul clásico de corte ajustado" 
+                            class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                        >
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold text-gray-900">Pantalón Denim Azul</h3>
+                        <p class="text-xs text-gray-500 mt-1">Pantalones</p>
+                        <p class="text-xs text-gray-600 mt-2">Tallas: 28-40</p>
+                        <p class="text-lg font-bold text-gray-900 mt-3">€89.00</p>
+                        <p class="text-xs text-gray-400 mt-1">Ref: PDA-003</p>
+                        <a href="producto.html" class="mt-4 block w-full bg-gray-900 text-white text-center py-2 rounded-lg text-sm font-medium hover:bg-gray-800 transition">
+                            Ver producto
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Producto 4 -->
+                <article class="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="aspect-square bg-gray-100 overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1559056199-641a0ac8b3f4?w=400&h=400&fit=crop" 
+                            alt="Reloj de pulsera elegante con correa de cuero" 
+                            class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                        >
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold text-gray-900">Reloj Cuero Negro</h3>
+                        <p class="text-xs text-gray-500 mt-1">Accesorios</p>
+                        <p class="text-xs text-gray-600 mt-2">Talla única</p>
+                        <p class="text-lg font-bold text-gray-900 mt-3">€159.00</p>
+                        <p class="text-xs text-gray-400 mt-1">Ref: REL-004</p>
+                        <a href="producto.html" class="mt-4 block w-full bg-gray-900 text-white text-center py-2 rounded-lg text-sm font-medium hover:bg-gray-800 transition">
+                            Ver producto
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Producto 5 -->
+                <article class="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="aspect-square bg-gray-100 overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=400&h=400&fit=crop" 
+                            alt="Zapato formal de cuero marrón para profesionales" 
+                            class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                        >
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold text-gray-900">Zapato Oxford Marrón</h3>
+                        <p class="text-xs text-gray-500 mt-1">Calzado</p>
+                        <p class="text-xs text-gray-600 mt-2">Tallas: 36-46</p>
+                        <p class="text-lg font-bold text-gray-900 mt-3">€149.00</p>
+                        <p class="text-xs text-gray-400 mt-1">Ref: ZOX-005</p>
+                        <a href="producto.html" class="mt-4 block w-full bg-gray-900 text-white text-center py-2 rounded-lg text-sm font-medium hover:bg-gray-800 transition">
+                            Ver producto
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Producto 6 -->
+                <article class="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="aspect-square bg-gray-100 overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1618886996032-5d745e7f5b72?w=400&h=400&fit=crop" 
+                            alt="Camisa de lino beige ideal para clima cálido" 
+                            class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                        >
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold text-gray-900">Camisa Lino Beige</h3>
+                        <p class="text-xs text-gray-500 mt-1">Camisas</p>
+                        <p class="text-xs text-gray-600 mt-2">Tallas: XS-XL</p>
+                        <p class="text-lg font-bold text-gray-900 mt-3">€79.00</p>
+                        <p class="text-xs text-gray-400 mt-1">Ref: CLB-006</p>
+                        <a href="producto.html" class="mt-4 block w-full bg-gray-900 text-white text-center py-2 rounded-lg text-sm font-medium hover:bg-gray-800 transition">
+                            Ver producto
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Producto 7 -->
+                <article class="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="aspect-square bg-gray-100 overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1542319062-7bc02f1a38c8?w=400&h=400&fit=crop" 
+                            alt="Pantalón gris de lana para clima frío" 
+                            class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                        >
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold text-gray-900">Pantalón Lana Gris</h3>
+                        <p class="text-xs text-gray-500 mt-1">Pantalones</p>
+                        <p class="text-xs text-gray-600 mt-2">Tallas: 28-42</p>
+                        <p class="text-lg font-bold text-gray-900 mt-3">€99.00</p>
+                        <p class="text-xs text-gray-400 mt-1">Ref: PLG-007</p>
+                        <a href="producto.html" class="mt-4 block w-full bg-gray-900 text-white text-center py-2 rounded-lg text-sm font-medium hover:bg-gray-800 transition">
+                            Ver producto
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Producto 8 -->
+                <article class="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="aspect-square bg-gray-100 overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1523439773649-c0888714646d?w=400&h=400&fit=crop" 
+                            alt="Gafas de sol estilo aviador con marco metálico" 
+                            class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                        >
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold text-gray-900">Gafas Aviador Metal</h3>
+                        <p class="text-xs text-gray-500 mt-1">Accesorios</p>
+                        <p class="text-xs text-gray-600 mt-2">Talla única</p>
+                        <p class="text-lg font-bold text-gray-900 mt-3">€119.00</p>
+                        <p class="text-xs text-gray-400 mt-1">Ref: GAV-008</p>
+                        <a href="producto.html" class="mt-4 block w-full bg-gray-900 text-white text-center py-2 rounded-lg text-sm font-medium hover:bg-gray-800 transition">
+                            Ver producto
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Producto 9 -->
+                <article class="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="aspect-square bg-gray-100 overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1552062407-98eeb64c6a62?w=400&h=400&fit=crop" 
+                            alt="Zapatilla casual negra con suela de goma gruesa" 
+                            class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                        >
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold text-gray-900">Zapatilla Urban Negro</h3>
+                        <p class="text-xs text-gray-500 mt-1">Calzado</p>
+                        <p class="text-xs text-gray-600 mt-2">Tallas: 35-48</p>
+                        <p class="text-lg font-bold text-gray-900 mt-3">€109.00</p>
+                        <p class="text-xs text-gray-400 mt-1">Ref: ZUN-009</p>
+                        <a href="producto.html" class="mt-4 block w-full bg-gray-900 text-white text-center py-2 rounded-lg text-sm font-medium hover:bg-gray-800 transition">
+                            Ver producto
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Producto 10 -->
+                <article class="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="aspect-square bg-gray-100 overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1589992699360-42c05604ab8f?w=400&h=400&fit=crop" 
+                            alt="Camisa polo azul marino de algodón premium" 
+                            class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                        >
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold text-gray-900">Polo Algodón Azul</h3>
+                        <p class="text-xs text-gray-500 mt-1">Camisas</p>
+                        <p class="text-xs text-gray-600 mt-2">Tallas: S-XL</p>
+                        <p class="text-lg font-bold text-gray-900 mt-3">€59.00</p>
+                        <p class="text-xs text-gray-400 mt-1">Ref: POL-010</p>
+                        <a href="producto.html" class="mt-4 block w-full bg-gray-900 text-white text-center py-2 rounded-lg text-sm font-medium hover:bg-gray-800 transition">
+                            Ver producto
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Producto 11 -->
+                <article class="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="aspect-square bg-gray-100 overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1542272215-f96d19555a86?w=400&h=400&fit=crop" 
+                            alt="Pantalón chino negro de corte slim versátil" 
+                            class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                        >
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold text-gray-900">Pantalón Chino Negro</h3>
+                        <p class="text-xs text-gray-500 mt-1">Pantalones</p>
+                        <p class="text-xs text-gray-600 mt-2">Tallas: 28-40</p>
+                        <p class="text-lg font-bold text-gray-900 mt-3">€79.00</p>
+                        <p class="text-xs text-gray-400 mt-1">Ref: PCH-011</p>
+                        <a href="producto.html" class="mt-4 block w-full bg-gray-900 text-white text-center py-2 rounded-lg text-sm font-medium hover:bg-gray-800 transition">
+                            Ver producto
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Producto 12 -->
+                <article class="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="aspect-square bg-gray-100 overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400&h=400&fit=crop" 
+                            alt="Mochila de cuero negro para uso diario" 
+                            class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                        >
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold text-gray-900">Mochila Cuero Negro</h3>
+                        <p class="text-xs text-gray-500 mt-1">Accesorios</p>
+                        <p class="text-xs text-gray-600 mt-2">Talla única</p>
+                        <p class="text-lg font-bold text-gray-900 mt-3">€189.00</p>
+                        <p class="text-xs text-gray-400 mt-1">Ref: MCN-012</p>
+                        <a href="producto.html" class="mt-4 block w-full bg-gray-900 text-white text-center py-2 rounded-lg text-sm font-medium hover:bg-gray-800 transition">
+                            Ver producto
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Producto 13 -->
+                <article class="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="aspect-square bg-gray-100 overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=400&fit=crop" 
+                            alt="Botín de cuero con tacón bajo para invierno" 
+                            class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                        >
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold text-gray-900">Botín Cuero Marrón</h3>
+                        <p class="text-xs text-gray-500 mt-1">Calzado</p>
+                        <p class="text-xs text-gray-600 mt-2">Tallas: 35-42</p>
+                        <p class="text-lg font-bold text-gray-900 mt-3">€139.00</p>
+                        <p class="text-xs text-gray-400 mt-1">Ref: BOT-013</p>
+                        <a href="producto.html" class="mt-4 block w-full bg-gray-900 text-white text-center py-2 rounded-lg text-sm font-medium hover:bg-gray-800 transition">
+                            Ver producto
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Producto 14 -->
+                <article class="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="aspect-square bg-gray-100 overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1596777684687-36319db52862?w=400&h=400&fit=crop" 
+                            alt="Camisa negra ceñida de algodón elástico" 
+                            class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                        >
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold text-gray-900">Camisa Negra Slim</h3>
+                        <p class="text-xs text-gray-500 mt-1">Camisas</p>
+                        <p class="text-xs text-gray-600 mt-2">Tallas: XS-XL</p>
+                        <p class="text-lg font-bold text-gray-900 mt-3">€74.00</p>
+                        <p class="text-xs text-gray-400 mt-1">Ref: CNS-014</p>
+                        <a href="producto.html" class="mt-4 block w-full bg-gray-900 text-white text-center py-2 rounded-lg text-sm font-medium hover:bg-gray-800 transition">
+                            Ver producto
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Producto 15 -->
+                <article class="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="aspect-square bg-gray-100 overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1542292026-7eec264c27ff?w=400&h=400&fit=crop" 
+                            alt="Zapatilla running blanca con amortiguación máxima" 
+                            class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                        >
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold text-gray-900">Zapatilla Running Pro</h3>
+                        <p class="text-xs text-gray-500 mt-1">Calzado</p>
+                        <p class="text-xs text-gray-600 mt-2">Tallas: 36-46</p>
+                        <p class="text-lg font-bold text-gray-900 mt-3">€139.00</p>
+                        <p class="text-xs text-gray-400 mt-1">Ref: ZRP-015</p>
+                        <a href="producto.html" class="mt-4 block w-full bg-gray-900 text-white text-center py-2 rounded-lg text-sm font-medium hover:bg-gray-800 transition">
+                            Ver producto
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Producto 16 -->
+                <article class="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="aspect-square bg-gray-100 overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1591208419267-ee4ecabbbffd?w=400&h=400&fit=crop" 
+                            alt="Cinturón de cuero marrón oscuro con hebilla plateada" 
+                            class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                        >
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold text-gray-900">Cinturón Cuero Marrón</h3>
+                        <p class="text-xs text-gray-500 mt-1">Accesorios</p>
+                        <p class="text-xs text-gray-600 mt-2">Talla única</p>
+                        <p class="text-lg font-bold text-gray-900 mt-3">€49.00</p>
+                        <p class="text-xs text-gray-400 mt-1">Ref: CCM-016</p>
+                        <a href="producto.html" class="mt-4 block w-full bg-gray-900 text-white text-center py-2 rounded-lg text-sm font-medium hover:bg-gray-800 transition">
+                            Ver producto
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Producto 17 -->
+                <article class="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="aspect-square bg-gray-100 overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1542272604-787c62d465d1?w=400&h=400&fit=crop" 
+                            alt="Pantalón vaquero negro desgastado con corte estilo vintage" 
+                            class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                        >
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold text-gray-900">Pantalón Denim Negro</h3>
+                        <p class="text-xs text-gray-500 mt-1">Pantalones</p>
+                        <p class="text-xs text-gray-600 mt-2">Tallas: 28-42</p>
+                        <p class="text-lg font-bold text-gray-900 mt-3">€89.00</p>
+                        <p class="text-xs text-gray-400 mt-1">Ref: PDN-017</p>
+                        <a href="producto.html" class="mt-4 block w-full bg-gray-900 text-white text-center py-2 rounded-lg text-sm font-medium hover:bg-gray-800 transition">
+                            Ver producto
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Producto 18 -->
+                <article class="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="aspect-square bg-gray-100 overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1596777684687-36319db52862?w=400&h=400&fit=crop" 
+                            alt="Camisa de cuadros roja y blanca para look casual" 
+                            class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                        >
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold text-gray-900">Camisa Cuadros Roja</h3>
+                        <p class="text-xs text-gray-500 mt-1">Camisas</p>
+                        <p class="text-xs text-gray-600 mt-2">Tallas: S-XL</p>
+                        <p class="text-lg font-bold text-gray-900 mt-3">€64.00</p>
+                        <p class="text-xs text-gray-400 mt-1">Ref: CCR-018</p>
+                        <a href="producto.html" class="mt-4 block w-full bg-gray-900 text-white text-center py-2 rounded-lg text-sm font-medium hover:bg-gray-800 transition">
+                            Ver producto
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Producto 19 -->
+                <article class="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="aspect-square bg-gray-100 overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=400&h=400&fit=crop" 
+                            alt="Zapato de cuero negro brillante para ocasiones formales" 
+                            class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                        >
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold text-gray-900">Zapato Formal Negro</h3>
+                        <p class="text-xs text-gray-500 mt-1">Calzado</p>
+                        <p class="text-xs text-gray-600 mt-2">Tallas: 36-47</p>
+                        <p class="text-lg font-bold text-gray-900 mt-3">€159.00</p>
+                        <p class="text-xs text-gray-400 mt-1">Ref: ZFN-019</p>
+                        <a href="producto.html" class="mt-4 block w-full bg-gray-900 text-white text-center py-2 rounded-lg text-sm font-medium hover:bg-gray-800 transition">
+                            Ver producto
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Producto 20 -->
+                <article class="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="aspect-square bg-gray-100 overflow-hidden">
+                        <img 
+                            src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?w=400&h=400&fit=crop" 
+                            alt="Gorro de lana gris perfecto para invierno" 
+                            class="w-full h-full object-cover hover:scale-105 transition duration-300"
+                        >
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-sm font-semibold text-gray-900">Gorro Lana Gris</h3>
+                        <p class="text-xs text-gray-500 mt-1">Accesorios</p>
+                        <p class="text-xs text-gray-600 mt-2">Talla única</p>
+                        <p class="text-lg font-bold text-gray-900 mt-3">€39.00</p>
+                        <p class="text-xs text-gray-400 mt-1">Ref: GLG-020</p>
+                        <a href="producto.html" class="mt-4 block w-full bg-gray-900 text-white text-center py-2 rounded-lg text-sm font-medium hover:bg-gray-800 transition">
+                            Ver producto
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-gray-100 mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+                <!-- Categorías -->
+                <aside>
+                    <h3 class="text-sm font-semibold text-white mb-4">Categorías</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Calzado</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Camisas</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Pantalones</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Accesorios</a></li>
+                    </ul>
+                </aside>
+
+                <!-- Legal -->
+                <aside>
+                    <h3 class="text-sm font-semibold text-white mb-4">Legal</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Términos y condiciones</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Política de privacidad</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Sobre la marca</a></li>
+                    </ul>
+                </aside>
+
+                <!-- Contacto -->
+                <aside>
+                    <h3 class="text-sm font-semibold text-white mb-4">Contacto</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li class="text-gray-400">
+                            <span>Correo:</span> <a href="mailto:info@premiumfashion.com" class="text-gray-300 hover:text-white transition">info@premiumfashion.com</a>
+                        </li>
+                        <li class="text-gray-400">
+                            <span>Teléfono:</span> <a href="tel:+33123456789" class="text-gray-300 hover:text-white transition">+33 (1) 23 45 67 89</a>
+                        </li>
+                        <li class="text-gray-400">
+                            Síguenos en nuestras redes sociales
+                        </li>
+                    </ul>
+                </aside>
+
+                <!-- Información adicional -->
+                <aside>
+                    <h3 class="text-sm font-semibold text-white mb-4">Premium Fashion</h3>
+                    <p class="text-sm text-gray-400">
+                        Ropa premium de diseño francés. Calidad excepcional, estilo atemporal. Tu referencia en moda.
+                    </p>
+                </aside>
+
+            </div>
+
+            <!-- Copyright -->
+            <div class="border-t border-gray-800 mt-8 pt-8">
+                <p class="text-center text-sm text-gray-400">
+                    &copy; 2026 Premium Fashion. Todos los derechos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
